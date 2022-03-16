@@ -4,9 +4,10 @@ software required:
 * Parmed: conda install -c conda-forge parmed
 
 download Yang's code into $HOME/programs/:
-* cg_simtk_protein_folding
+* cg_simtk_protein_folding 
 * software_for_cg_modeling
 
+Give permission to all files in these folder: `chmod -R +x FOLDER`
 Then, add the following to .bashrc:
 
 ```
