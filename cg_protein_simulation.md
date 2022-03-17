@@ -27,7 +27,7 @@ export PATH=${PATH}:~/programs/cg_simtk_protein_folding/Analysis_protocol/
 ```
 
 # Procedure to perform CG simulation:
-1. scan for nscal value: opt_nscal.pl
+1. scan for nscal value: opt_nscal.pl ([more here](https://github.com/obrien-lab/cg_simtk_protein_folding/wiki/opt_nscal.pl))
 * input: native structure of the protein. Note that Histidine must name HIS, O and OXT are the name of Oxygen atoms of the C-terminal (not OT1, OT2 or something else)
 * domain.dat: domain definition from CATH database
 * command: `opt_nscal.pl -i 2ww4_native.pdb -d domain.dat -n 2`
