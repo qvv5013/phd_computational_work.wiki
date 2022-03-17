@@ -31,3 +31,5 @@ export PATH=${PATH}:~/programs/cg_simtk_protein_folding/Analysis_protocol/
 * input: native structure of the protein. Note that Histidine must name HIS, O and OXT are the name of Oxygen atoms of the C-terminal (not OT1, OT2 or something else)
 * domain.dat: domain definition from CATH database
 * command: `opt_nscal.pl -i 2ww4_native.pdb -d domain.dat -n 2`
+
+This will run 10 trajectories, each trajectory use 2 cores
