@@ -36,3 +36,25 @@ This will run 10 trajectories, each trajectory use 2 cores
 
 2. Create the CG model:
 * Generate .psf, .top, .cor and .prm file that can be used for MD simulations.
+An example is 2ww4, from JACS 2020- this protein contains 283 residues and is two-domain proteins. Domain 1: 1-164 and domain 2: 165-283
+scale factor:
+Domain 1: 1.114 (alpha-beta class)
+Domain 2: 1.114 (alpha-beta class)
+Interface: 2.124 (for the interaction between two domains)
+
+Prepare control.ctrl file:
+```
+pdbfile = 2ww4_native.pdb
+potential_name = bt
+casm = 0
+domain_file = domain_def.dat
+```
+domain_def.dat:
+```
+domain = 1-164
+domain = 165-283
+scale factor = 1.114
+scale factor = 1.114
+scale factor = 2.124
+```
+For more information, [check this](https://github.com/obrien-lab/cg_simtk_protein_folding/wiki/create_cg_protein_model.py)
