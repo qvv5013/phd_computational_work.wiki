@@ -57,4 +57,6 @@ scale factor = 1.114
 scale factor = 1.114
 scale factor = 2.124
 ```
-For more information, [check this](https://github.com/obrien-lab/cg_simtk_protein_folding/wiki/create_cg_protein_model.py)
+For more information, [check this](https://github.com/obrien-lab/cg_simtk_protein_folding/wiki/create_cg_protein_model.py).
+Then run the command to generate the model:
+`create_cg_protein_model.py -f control.ctrl`
