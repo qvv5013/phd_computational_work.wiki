@@ -1,6 +1,6 @@
-software required:
-*  anaconda
-*  OpenMM: conda install -c conda-forge openmm
+# software required:
+* anaconda
+* OpenMM: conda install -c conda-forge openmm
 * Parmed: conda install -c conda-forge parmed
 
 download Yang's code into $HOME/programs/:
@@ -36,7 +36,7 @@ This will run 10 trajectories, each trajectory use 2 cores
 
 2. Create the CG model:
 * Generate .psf, .top, .cor and .prm file that can be used for MD simulations.
-An example is 2ww4, from JACS 2020- this protein contains 283 residues and is two-domain proteins. Domain 1: 1-164 and domain 2: 165-283
+An example is 2ww4, from JACS 2020- this protein contains 283 residues and is two-domain protein. Domain 1: 1-164 and domain 2: 165-283
 scale factor:
 Domain 1: 1.114 (alpha-beta class)
 Domain 2: 1.114 (alpha-beta class)
