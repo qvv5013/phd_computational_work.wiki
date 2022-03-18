@@ -12,7 +12,8 @@ change PDB input name in 1_gmx to correct file name.
 # 1: generate gro file
 `1_gmx.sh`
 
-# 2: generate position restraint for the outer region of the ribosome, all heavy atoms are not within R=25A, force constant =10.000 kj/mol/nm^2
+# 2: Generate position restrait
+generate position restraint for the outer region of the ribosome, all heavy atoms are not within R=25A, force constant =10.000 kj/mol/nm^2
 `python 2_gen_posre_out.py`
 
 ################################################################################################
@@ -37,12 +38,12 @@ change PDB input name in 1_gmx to correct file name.
 # 6. solvate the box:
 `gmx solvate -cp newbox_extend.gro -cs spc216.gro -p topol.top -o solv.gro`
 # 7. adding Ions:
-`cp ../mdp/ions.mdp . && gmx grompp -f ions.mdp -c solv.gro -p topol.top -o ions.tpr`
-# echo -e "14" | 
-`gmx genion -s ions.tpr -o solv_KCL.gro -p topol.top -pname K -nname CL -neutral -conc 0.15`
-
-`gmx grompp -f ions.mdp -c solv_KCL.gro -p topol.top -o ions.tpr`
-` echo -e "16" | gmx genion -s ions.tpr -o solv_ions.gro -p topol.top -pname MG -nname CL -pq 2 -conc 0.007`
+```
+cp ../mdp/ions.mdp . && gmx grompp -f ions.mdp -c solv.gro -p topol.top -o ions.tpr
+echo -e "14" | gmx genion -s ions.tpr -o solv_KCL.gro -p topol.top -pname K -nname CL -neutral -conc 0.15
+gmx grompp -f ions.mdp -c solv_KCL.gro -p topol.top -o ions.tpr
+echo -e "16" | gmx genion -s ions.tpr -o solv_ions.gro -p topol.top -pname MG -nname CL -pq 2 -conc 0.007
+```
 
 
 # 8. EM
