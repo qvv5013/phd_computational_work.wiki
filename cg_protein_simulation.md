@@ -33,3 +33,6 @@ export PATH=${PATH}:~/programs/cg_simtk_protein_folding/Analysis_protocol/
 * command: `opt_nscal.pl -i 2ww4_native.pdb -d domain.dat -n 2`
 
 This will run 10 trajectories, each trajectory use 2 cores
+
+2. Create the CG model:
+* Generate .psf, .top, .cor and .prm file that can be used for MD simulations.
