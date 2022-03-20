@@ -43,6 +43,9 @@ echo -e "0" | gmx_mpi trjconv -s md1/md1.tpr -f md1/md1.xtc -o md1/md_nojump.xtc
 (select 1 for center (protein) and 1 for output ( protein)
 gmx_mpi trjconv -s md1/md1.tpr -f md1/md_nojump.xtc -center -pbc mol -ur compact -o md1/md_protein_nopbc.xtc
 ```
+## RMSD Analysis
+`echo -e "3\n3" | gmx_mpi rms -s ../mdp/2f4k_mod.gro -f md1/md_protein_nopbc.xtc -o rmsd/rmsd1.xvg`
+
 ### run next part of md
 ```
 mkdir md2
