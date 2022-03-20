@@ -36,7 +36,7 @@ cp ../../mdp/job_md_restart.sh .
 ## Analysis
 #### Remove PBC and extract protein only
 ```
-gmx_mpi trjconv -s md1/md1.tpr -f md1/md1.xtc -o md1/md_nojump.xtc -pbc nojump
+echo -e "0" | gmx_mpi trjconv -s md1/md1.tpr -f md1/md1.xtc -o md1/md_nojump.xtc -pbc nojump
 gmx_mpi trjconv -s md1/md1.tpr -f md1/md_nojump.xtc -center -pbc mol -ur compact -o md1/md_protein_nopbc.xtc
 ```
 ### run next part of md
