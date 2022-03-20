@@ -18,17 +18,20 @@ mkdir em && cp ../mdp/minim.mdp em && gmx_mpi grompp -f em/minim.mdp -c solv_ion
 cd em && gmx_mpi mdrun -v -deffnm em
 ```
 ## NVT
+```
 cd ../ && mkdir nvt && cp ../mdp/nvt.mdp nvt/ && cp ../mdp/job_nvt.sh nvt/
 gmx_mpi grompp -f nvt/nvt.mdp -c em/em.gro -r em/em.gro -p topol.top -o nvt/nvt.tpr
-
+```
 ## NPT 
+```
 mkdir npt && cp ../mdp/npt.mdp npt && cp ../mdp/job_npt.sh npt
 gmx_mpi grompp -f npt/npt.mdp -c nvt/nvt.gro -r nvt/nvt.gro -t nvt/nvt.cpt -p topol.top -o npt/npt.tpr
-
+```
 ## MD1
+```
 mkdir md1 && cp ../mdp/md.mdp md1/ && cp ../mdp/job_md.sh md1
 gmx_mpi grompp -f md1/md.mdp -c npt/npt.gro -t npt/npt.cpt -p topol.top -o md1/md1.tpr
-
+```
 
 ## restart:
 cp ../../mdp/job_md_restart.sh .
