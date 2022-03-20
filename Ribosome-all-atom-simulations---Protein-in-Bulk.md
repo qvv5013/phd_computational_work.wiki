@@ -56,6 +56,12 @@ vim job_md.sh
 sbatch job_md.sh
 ```
 
+Or Extend from the previous tpr:
+```
+gmx_mpi convert-tpr -s md1/md1.tpr -extend 1000000 -o md2/md2.tpr
+
+```
+
 In case restart (continue )simulation, change gmx command: gmx_mpi mdrun -s md.tpr -deffnm md -cpi md.cpt
 
 MD3:
