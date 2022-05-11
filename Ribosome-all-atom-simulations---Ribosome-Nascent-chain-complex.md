@@ -135,3 +135,10 @@ gmx_mpi grompp -f md11/md.mdp -c md10/md10.gro -r npt/npt.gro -t md10/md10.cpt -
 mkdir md12 && cp md11/md.mdp md12/ && cp md11/job_md.sh md12/ && cp md11/job_md_restart.sh md12/
 gmx_mpi grompp -f md12/md.mdp -c md11/md11.gro -r npt/npt.gro -t md11/md11.cpt -n index.ndx -p topol.top -o md12/md12.tpr
 ```
+---------------------------------------------
+# Analysis
+
+## extract villin coordinate only:
+`gmx trjconv -s md.tpr -f md.xtc -n ../index.ndx -o villin_only.xtc`
+
+script to automatic extract for each trajectory:
